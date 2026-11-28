@@ -56,3 +56,7 @@ footer{padding:22px;text-align:center;background:#062e56;color:#c5d9e9;font-size
 <section id="faq"><h2 class="section-title">Frequently Asked Questions</h2><p class="intro">Quick information about our water treatment services.</p><div class="faq"><details><summary>Do you provide RO purifier service and repair?</summary><p>Yes. Contact us on WhatsApp or phone to discuss RO purifier servicing, repair or installation.</p></details><details><summary>Do you install water softener and pressure pump systems?</summary><p>We provide water softener and pressure pump system solutions. Contact us to discuss your requirements.</p></details><details><summary>How can I request service?</summary><p>Call or WhatsApp Hema Gor at +91 98790 02458 for sales, service, installation or consultation.</p></details></div></section>
 <section id="contact" class="contact"><h2>Need Water Treatment Help?</h2><p>Call or WhatsApp us for sales, service, installation or consultation.</p><p><strong>Hema Gor</strong> · Ahmedabad, Gujarat</p><p>📞 <a href="tel:+919879002458">+91 98790 02458</a></p><a class="btn" href="https://wa.me/919879002458?text=Hello%20Water%20Solutions%2C%20please%20contact%20me" target="_blank" rel="noopener">WhatsApp Now</a><a class="btn secondary" href="tel:+919879002458">Call Now</a></section>
 </main><footer>© <span id="year"></span> Water Solutions · Purity • Quality • Care</footer><script>document.getElementById('year').textContent=new Date().getFullYear();</script></body></html>
+</style>
+<body>
+</body>
+</html>
